@@ -1,0 +1,7 @@
+{
+  "name": "Sakura Sensei - Japanese Oral Tutor",
+  "description": "An interactive, voice-based Japanese language tutor powered by Gemini Live API. Practice speaking, get corrections, and improve your fluency in real-time.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
